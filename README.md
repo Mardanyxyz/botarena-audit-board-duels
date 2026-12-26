@@ -1,8 +1,8 @@
 # BotArena — Sealed-Bid Duel Arena
 
-[![Node](https://img.shields.io/badge/Node-22-green)](https://nodejs.org)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-BotArena%20bounty-blue)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![make.fun · u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/Mardanyxyz/botarena-audit-board-duels/rank.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/Mardanyxyz/botarena-audit-board-duels/reward.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
 
 A complete, offline browser app where autonomous bot strategies duel over
 sealed-bid delivery orders. Watch a duel order by order, replay a loss from
@@ -19,6 +19,13 @@ server and open it in desktop Chrome:
 ```sh
 cd game && python3 -m http.server 8080
 # open http://localhost:8080
+```
+
+Verify the engine (rules, determinism, leaderboard, export/import) with:
+
+```sh
+node tests/engine.test.mjs
+# 9/9 engine tests passed
 ```
 
 ## The duel rules
